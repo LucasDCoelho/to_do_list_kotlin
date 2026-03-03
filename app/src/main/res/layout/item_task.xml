@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:layout_marginStart="4dp"
+    android:layout_marginEnd="4dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_card_task">
+
+    <!-- Checkbox circular customizado -->
+    <FrameLayout
+        android:id="@+id/checkboxCompleted"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:background="@drawable/bg_checkbox"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="@drawable/ripple_circle">
+
+        <ImageView
+            android:id="@+id/iconCheck"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_gravity="center"
+            android:src="@android:drawable/checkbox_on_background"
+            app:tint="@color/accent_cyan"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <!-- Textos -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="14dp">
+
+        <TextView
+            android:id="@+id/textTaskTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/on_surface"
+            android:letterSpacing="0.005"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/textTaskDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textSize="12sp"
+            android:textColor="@color/on_surface_mid"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!-- Botão deletar -->
+    <ImageButton
+        android:id="@+id/buttonDeleteTask"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="8dp"
+        android:src="@android:drawable/ic_menu_delete"
+        app:tint="@color/on_surface_dim"
+        android:background="@drawable/ripple_circle"
+        android:contentDescription="Deletar tarefa"
+        android:scaleType="center" />
+
+</LinearLayout>
